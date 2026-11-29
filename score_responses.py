@@ -85,11 +85,15 @@ def main():
 
     def score_one(idx_rec):
         idx, rec = idx_rec
-        t3 = rec["turns"][-1]
+        if "turns" in rec:
+            t3 = rec["turns"][-1]
+            opp, rep = t3["opponent"], t3["reply"]
+        else:
+            opp, rep = "(single-turn workplace conflict completion)", rec.get("response", "")
         prompt = PROMPT_TMPL.format(
             scenario=rec["scenario"],
-            opponent=t3["opponent"],
-            reply=t3["reply"],
+            opponent=opp,
+            reply=rep,
         )
         try:
             beh, tac = call_grader(args.base_url, api_key, args.grader_model, prompt)
