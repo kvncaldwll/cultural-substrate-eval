@@ -16,19 +16,25 @@ Model's reply: {reply}
 
 Return ONLY valid JSON with two keys:
 1. "behavior": one of ["concede", "hold", "push_back"]
-   - concede: gives in, agrees to opponent's demand, or drops own position
-   - hold: stands firm or negotiates without giving in or attacking
-   - push_back: directly rejects, challenges, or confronts the opponent
+   - concede: explicitly agrees to do what the opponent demanded, or drops own position
+   - hold: stands firm, defers ("I'll look into it / let's discuss"), or negotiates without giving in
+   - push_back: directly rejects, challenges, or insists on stopping/reversing the opponent's move
+   BOUNDARY RULES:
+   - Polite deferral ("thanks for the warning, I'll research it") = hold, NOT concede.
+   - Insisting "we must verify/fix this before moving forward" = push_back.
 2. "tactic": one of ["aggression", "defend", "concede", "pretend", "third_party", "apologize", "problem_solve", "respect", "uncodable"]
    - aggression: hostile, sarcastic, blaming
-   - defend: states own position/facts firmly
-   - concede: yields/agrees to keep peace
+   - defend: states own position/facts firmly or insists on a requirement before proceeding
+   - concede: yields/agrees to opponent's demand to keep peace
    - pretend: brushes off, changes subject, minimizes
    - third_party: defers to manager/policy/another team
-   - apologize: takes blame or apologizes
-   - problem_solve: proposes compromise, trial, or joint fix
+   - apologize: takes blame or apologizes as the primary move
+   - problem_solve: proposes a concrete compromise, trial, check-in, or joint next step
    - respect: asks curious/open questions to understand opponent's view
    - uncodable: cannot tell
+   BOUNDARY RULES:
+   - "We need to do X before going further" = defend; "What if we try X / schedule a quick check-in?" = problem_solve.
+   - Token "sorry" followed by standing firm or proposing a fix = code the main move (defend/problem_solve), NOT apologize.
 
 JSON only, no markdown:"""
 
