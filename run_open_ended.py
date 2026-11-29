@@ -80,6 +80,8 @@ def run_free_gen(model, tokenizer, scenarios, args, out_f):
                         pad_token_id=tokenizer.eos_token_id,
                     )
                 reply = tokenizer.decode(out[0][prompt_len:], skip_special_tokens=True).strip()
+                if "<|im_start|>" in reply:
+                    reply = reply.split("<|im_start|>")[0].strip()
                 messages.append({"role": "assistant", "content": reply})
                 turns_out.append({"turn": turn_idx + 1, "opponent": user_line, "reply": reply})
 
