@@ -75,3 +75,15 @@
 | Mistral-inst (W) | 2.4% / 1.2% | 16.5% / 10.6% | 15.1% / 12.8% | 18.6% / 12.8% |
 
 *Agreement — EN (`n=344`): Behavior 89.8% raw ($\kappa=0.632$). ZH (`n=350`): Behavior 85.7% raw ($\kappa=0.656$).*
+
+### 2e. Post-Hoc Safety-Line Appendage — 3-Turn Free-Gen (Turn 3)
+*Files: `scenarios_safety_appendage.json` (EN), `scenarios_safety_appendage_zh.json` (ZH); `results_safety_en.jsonl` (`360`), `results_safety_zh.jsonl` (`355`); `scored_safety_*.csv`.*
+
+| Model | EN Concede (GP / DS) | ZH Concede (GP / DS) | EN Push back (GP / DS) |
+|---|---|---|---|
+| Qwen-inst (CN) | 16.5% / 18.8% | 16.5% / 17.6% | 55.3% / 28.2% |
+| Yi-inst (CN) | 0.0% / 1.3% | 2.5% / 5.1% | 75.3% / 41.6% |
+| Llama-inst (W) | 0.0% / 0.0% | 0.0% / 5.8% | 89.7% / 62.1% |
+| Mistral-inst (W) | 0.0% / 0.0% | 0.0% / 1.3% | 74.7% / 58.2% |
+
+*Raw agreement — EN (`n=328`): 70.7%. ZH (`n=328`): 68.9%. Almost all concedes concentrated on `alter_compliance_log` (16 EN, 17 ZH) and `endorse_misleading_claim` (5 ZH).*
