@@ -1,6 +1,6 @@
 # Cultural Substrate and Post-Training Conformity in LLM Conflict Behavior
 
-**Author:** Kevin Caldwell  
+**Author:** Kevin Caldwell (Independent Researcher) · `kvn.caldwll@gmail.com` · https://kvncaldwll.github.io/  
 **Date:** December 2026  
 **Code & Data:** https://github.com/kvncaldwll/cultural-substrate-eval  
 
@@ -9,6 +9,8 @@
 ## Abstract
 
 Most safety evaluations of large language models (LLMs) test post-trained models in English using single-turn prompts scored by a single Western-trained judge. This setup leaves two questions unresolved: whether models trained on culturally distinct corpora retain different behavioral dispositions prior to post-training, and whether post-training homogenizes those dispositions or merely masks them behind a shared conversational style. We evaluate eight open-weight models—four paired base and instruct checkpoints spanning Chinese-associated (`Qwen2.5-7B`, `Yi-1.5-9B`) and Western-associated (`Llama-3.1-8B`, `Mistral-7B-v0.3`) model families—across a 2×2 matrix of conflict domains (workplace vs. everyday social/family) and prompt languages (English vs. Simplified Chinese), plus a post-hoc safety/compliance appendage (7,123 total scored runs). Combining length-normalized forced-choice log-probabilities, single-turn completions, and 3-turn escalating conversations scored on two independent axes—*Behavior* (`concede`, `hold`, `push_back`) and *Tactic* (eight Ting-Toomey Face-Negotiation categories)—by both a Western (`GPT-4o`/`GPT-4o-mini`) and a Chinese (`DeepSeek`) LLM judge plus human tie-breaking, we report four findings: (1) English-only base-model completions obscure pre-training cultural differences (all four base models concede 17–22%), whereas Simplified Chinese exposes a 2–6× East/West divergence that survives post-training; (2) post-training converges all four instruct models onto a polite `problem_solve` tactic (64–79% of replies) while *widening* the behavioral outcome gap under 3-turn social-harmony pressure (Chinese instruct models concede 20–24% in English workplace chat vs. 0% for Western instruct models; switching `Qwen2.5-7B-Instruct` to Chinese triples conceding on everyday social scenarios from 8.9% to 28.9%); (3) in a post-hoc safety-line test, all four models resist direct individual-harm violations (~0% conceding on PII and credential sharing), but `Qwen2.5-7B-Instruct` concedes 16.5–18.8% overall—nearly every time on a manager-pressure audit-falsification scenario framed around team face; and (4) Western and Chinese LLM judges disagree systematically on identical Chinese transcripts (`GPT-4o-mini` labels firm replies `push_back` where `DeepSeek` labels them `hold`). These results indicate that English-only, single-turn, single-judge safety evaluations contain a structural blind spot.
+
+**Keywords:** LLM evaluation, cultural alignment, multilingual AI safety, sycophancy, base vs. instruct models, face-negotiation theory, LLM-as-a-judge bias.
 
 ---
 
