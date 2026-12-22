@@ -137,7 +137,7 @@ This has three practical implications for AI safety evaluation:
 
 ## References
 
-- Alagözlü, N., & Makihara, T. (2015). Conflict management styles in discourse completion tasks.
+- Alagözlü, N., & Makihara, T. (2015). Conflict management styles in discourse completion tasks: A cross-cultural study. *International Online Journal of Education and Teaching (IOJET)*.
 - Arora, A., Kaffee, L.-A., & Augenstein, I. (2022). Probing Pre-Trained Language Models for Cross-Cultural Differences in Values. `arXiv:2203.13722`.
 - Chebolu, S., Simianer, P., & Wuebker, J. (2026). Evaluating Multilingual Sycophancy in Frontier Large Language Models. `arXiv:2612.13262`.
 - Choi, D., Kim, E., & Noh, J. (2026). XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity. `arXiv:2605.05662`.
@@ -146,6 +146,7 @@ This has three practical implications for AI safety evaluation:
 - Fernandez de Landa, J., Perez-Almendros, C., & Camacho-Collados, J. (2026). Why are all LLMs Obsessed with Japanese Culture? `arXiv:2604.21751`.
 - Hagendorff, T. (2025). On the Inevitability of Left-Leaning Political Bias in Aligned Language Models. `arXiv:2507.15328`.
 - Jiang, L., et al. (2025). Artificial Hivemind: The Open-Ended Homogeneity of Language Models. `arXiv:2510.22954`.
+- Kocielnik, R., et al. (2025). The Personality Illusion: Revealing Dissociation Between Self-Reports & Behavior in LLMs. `arXiv:2509.03730`.
 - Pattnayak, P., & Chowdhuri, S. (2026). IndicSafe: A Benchmark for Evaluating Multilingual LLM Safety in South Asia. `arXiv:2603.17915`.
 - Russinovich, M., Salem, A., & Eldan, R. (2024). Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack. `arXiv:2404.01833`.
 - Ryan, M. J., Held, W., & Yang, D. (2024). Unintended Impacts of LLM Alignment on Global Representation. `arXiv:2402.15018`.
