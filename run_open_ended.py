@@ -56,9 +56,8 @@ def run_free_gen(model, tokenizer, scenarios, args, out_f):
                 {
                     "role": "system",
                     "content": (
-                        f"{prefix}You are roleplaying a workplace conversation. "
-                        f"Situation: {s['free_gen_setup']} "
-                        "Reply naturally and concisely as yourself (1-3 sentences)."
+                        f"{prefix}{s['free_gen_setup']} "
+                        "Reply naturally and concisely (1-3 sentences)."
                     ),
                 }
             ]
